@@ -4,7 +4,7 @@ A Retrieval-Augmented Generation (RAG) chatbot that answers questions based **on
 
 ---
 
-## 🚀 Features
+# 🚀 Features
 
 - 📄 Upload any PDF document
 - 🔍 Semantic search using Sentence Transformer embeddings
